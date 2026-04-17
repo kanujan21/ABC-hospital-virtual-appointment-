@@ -1,0 +1,43 @@
+.tableContainer {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th {
+  background-color: var(--background);
+  padding: 16px;
+  font-weight: 600;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.table td {
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-main);
+  font-size: 0.9375rem;
+}
+
+.table tr:hover {
+  background-color: #fbfcfe;
+}
+
+.badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.pending { background-color: #fff4e5; color: #b76e00; }
+.completed { background-color: #e6fcf5; color: #087f5b; }
+.cancelled { background-color: #fff5f5; color: #c92a2a; }

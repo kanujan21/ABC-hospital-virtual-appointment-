@@ -1,0 +1,4 @@
+/* Clean up App.css as we are using modular CSS */
+#root {
+  width: 100%;
+}
